@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 20:51">
+<yml_catalog date="2026-12-02 02:54">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24155,16 +24155,16 @@
         <categoryId>900008</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a698fe99eb59de9c" available="false">
-        <name>Смартфон Apple iPhone 16e 256 ГБ White, 2 SIM</name>
-        <price>52100</price>
+      <offer id="a8884ac64b4924bc" available="false">
+        <name>Смартфон Apple iPhone 16e 256 ГБ Black, 2 SIM</name>
+        <price>53100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900008</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a8884ac64b4924bc" available="false">
-        <name>Смартфон Apple iPhone 16e 256 ГБ Black, 2 SIM</name>
-        <price>52700</price>
+      <offer id="a698fe99eb59de9c" available="false">
+        <name>Смартфон Apple iPhone 16e 256 ГБ White, 2 SIM</name>
+        <price>53100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900008</categoryId>
         <vendor>Apple</vendor>
@@ -24654,7 +24654,14 @@
       </offer>
       <offer id="aebed2bcf08d9eed" available="false">
         <name>Смартфон Apple iPhone Air 1 ТБ Black, eSIM</name>
-        <price>97200</price>
+        <price>99200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900015</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a4692ec21a3bf310" available="false">
+        <name>Смартфон Apple iPhone Air 1 ТБ White, eSIM</name>
+        <price>105200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900015</categoryId>
         <vendor>Apple</vendor>
