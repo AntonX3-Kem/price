@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 13:42">
+<yml_catalog date="2026-12-01 20:51">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24232,27 +24232,6 @@
         <categoryId>900009</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a3bfc8d3f14411bb" available="false">
-        <name>Смартфон Apple iPhone 16 256 ГБ Pink, SIM + eSIM</name>
-        <price>86900</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900009</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="aadd4ea67a942bfe" available="false">
-        <name>Смартфон Apple iPhone 16 256 ГБ Ultramarine, SIM + eSIM</name>
-        <price>87900</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900009</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="aacb772432eb549e" available="false">
-        <name>Смартфон Apple iPhone 16 256 ГБ White, SIM + eSIM</name>
-        <price>87900</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900009</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
       <offer id="ae824da9b7937e1d" available="false">
         <name>Смартфон Apple iPhone 16 Plus 128 ГБ Ultramarine, SIM + eSIM</name>
         <price>71600</price>
@@ -24606,13 +24585,6 @@
       <offer id="af15996145b6b50e" available="false">
         <name>Смартфон Apple iPhone 17 512 ГБ Lavender, SIM + eSIM</name>
         <price>102400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900014</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a7d9cef1b5b22a42" available="false">
-        <name>Смартфон Apple iPhone 17 512 ГБ White, SIM + eSIM</name>
-        <price>103400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900014</categoryId>
         <vendor>Apple</vendor>
@@ -25081,7 +25053,7 @@
       </offer>
       <offer id="a7251c1fb77a2089" available="false">
         <name>Смартфон Apple iPhone 18 Pro 512 ГБ Burgundy, SIM + eSIM</name>
-        <price>148700</price>
+        <price>147200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900018</categoryId>
         <vendor>Apple</vendor>
@@ -25466,7 +25438,7 @@
       </offer>
       <offer id="a9ce618f819320a6" available="false">
         <name>Планшет Apple iPad 11 128 ГБ Yellow, Wi-Fi</name>
-        <price>46200</price>
+        <price>42700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
@@ -25480,7 +25452,7 @@
       </offer>
       <offer id="a2b648f56e8ad061" available="false">
         <name>Планшет Apple iPad 11 128 ГБ Silver, Wi-Fi + Cellular</name>
-        <price>56200</price>
+        <price>55200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
@@ -25499,23 +25471,23 @@
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
       </offer>
+      <offer id="aa3e83b9d327a4b8" available="false">
+        <name>Планшет Apple iPad 11 256 ГБ Yellow, Wi-Fi</name>
+        <price>52700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900021</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
       <offer id="aad7c394a0c7a938" available="false">
         <name>Планшет Apple iPad 11 256 ГБ Pink, Wi-Fi</name>
-        <price>56700</price>
+        <price>53700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a1e48cf04b77f546" available="false">
         <name>Планшет Apple iPad 11 256 ГБ Silver, Wi-Fi</name>
-        <price>56700</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900021</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="aa3e83b9d327a4b8" available="false">
-        <name>Планшет Apple iPad 11 256 ГБ Yellow, Wi-Fi</name>
-        <price>56700</price>
+        <price>54700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
@@ -25949,14 +25921,14 @@
       </offer>
       <offer id="a6c6c2d76d489ac4" available="false">
         <name>Планшет Apple iPad Air 11″ M4 128 ГБ Purple, Wi-Fi</name>
-        <price>71200</price>
+        <price>67200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac25d0dfc692d43a" available="false">
         <name>Планшет Apple iPad Air 11″ M4 128 ГБ Starlight, Wi-Fi</name>
-        <price>71200</price>
+        <price>67200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -25977,28 +25949,28 @@
       </offer>
       <offer id="a49107110c44a5a9" available="false">
         <name>Планшет Apple iPad Air 11″ M4 256 ГБ Blue, Wi-Fi</name>
-        <price>84200</price>
+        <price>81500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ad093979130affeb" available="false">
         <name>Планшет Apple iPad Air 11″ M4 256 ГБ Gray, Wi-Fi</name>
-        <price>84200</price>
+        <price>81500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a98a2f3d7c2e8a3b" available="false">
         <name>Планшет Apple iPad Air 11″ M4 256 ГБ Purple, Wi-Fi</name>
-        <price>84200</price>
+        <price>81500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a1553d1e93af08b9" available="false">
         <name>Планшет Apple iPad Air 11″ M4 256 ГБ Starlight, Wi-Fi</name>
-        <price>84200</price>
+        <price>81500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -27034,7 +27006,7 @@
       </offer>
       <offer id="a9359eb1c4ad9a3c" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 16 ГБ / 1 ТБ Starlight</name>
-        <price>162700</price>
+        <price>162200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
