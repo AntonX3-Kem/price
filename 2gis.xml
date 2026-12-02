@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 22:14">
+<yml_catalog date="2026-12-03 04:22">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24080,14 +24080,14 @@
       </offer>
       <offer id="a83fd4c4d54e78f2" available="false">
         <name>Смартфон Apple iPhone 15 128 ГБ Blue, SIM + eSIM</name>
-        <price>57700</price>
+        <price>56700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900004</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a90fc47c7c05b6d0" available="false">
         <name>Смартфон Apple iPhone 15 128 ГБ Green, SIM + eSIM</name>
-        <price>59900</price>
+        <price>59700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900004</categoryId>
         <vendor>Apple</vendor>
@@ -27447,14 +27447,14 @@
       </offer>
       <offer id="a1698ccb39fd17dc" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M6 24 ГБ / 1 ТБ Silver</name>
-        <price>228300</price>
+        <price>241300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ad40b486a7cfe062" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M6 24 ГБ / 1 ТБ Space Black</name>
-        <price>228300</price>
+        <price>241300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
