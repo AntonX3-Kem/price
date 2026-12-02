@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 12:00">
+<yml_catalog date="2026-12-02 22:14">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24094,14 +24094,14 @@
       </offer>
       <offer id="a8e0228c15c64bab" available="false">
         <name>Смартфон Apple iPhone 15 256 ГБ Black, SIM + eSIM</name>
-        <price>66200</price>
+        <price>64700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900004</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="aca6190ee9d8a72a" available="false">
         <name>Смартфон Apple iPhone 15 256 ГБ Blue, SIM + eSIM</name>
-        <price>66700</price>
+        <price>64700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900004</categoryId>
         <vendor>Apple</vendor>
@@ -24199,21 +24199,21 @@
       </offer>
       <offer id="a548c9f91dda6e96" available="false">
         <name>Смартфон Apple iPhone 16 128 ГБ Pink, SIM + eSIM</name>
-        <price>66200</price>
+        <price>65700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900009</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="aa951935497a4091" available="false">
         <name>Смартфон Apple iPhone 16 128 ГБ Teal, SIM + eSIM</name>
-        <price>66200</price>
+        <price>65700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900009</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ad2fa10dd1f2f586" available="false">
         <name>Смартфон Apple iPhone 16 128 ГБ Ultramarine, SIM + eSIM</name>
-        <price>66200</price>
+        <price>65700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900009</categoryId>
         <vendor>Apple</vendor>
@@ -24318,7 +24318,14 @@
       </offer>
       <offer id="aa04404785ea1e80" available="false">
         <name>Смартфон Apple iPhone 16 Pro 128 ГБ Desert, 2 SIM</name>
-        <price>95600</price>
+        <price>93400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900011</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a622e44e18a5317f" available="false">
+        <name>Смартфон Apple iPhone 16 Pro 512 ГБ Black, SIM + eSIM, 89% АКБ, 581 цикл</name>
+        <price>49800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900011</categoryId>
         <vendor>Apple</vendor>
@@ -24444,7 +24451,7 @@
       </offer>
       <offer id="a789509b33241a73" available="false">
         <name>Смартфон Apple iPhone 17e 512 ГБ Pink, SIM + eSIM</name>
-        <price>79700</price>
+        <price>79200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900013</categoryId>
         <vendor>Apple</vendor>
@@ -24491,16 +24498,16 @@
         <categoryId>900014</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="ada22ae6fabccb70" available="false">
-        <name>Смартфон Apple iPhone 17 256 ГБ Blue, eSIM</name>
-        <price>78700</price>
+      <offer id="a92154a87734838c" available="false">
+        <name>Смартфон Apple iPhone 17 256 ГБ Sage, SIM + eSIM</name>
+        <price>78500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900014</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a92154a87734838c" available="false">
-        <name>Смартфон Apple iPhone 17 256 ГБ Sage, SIM + eSIM</name>
-        <price>79200</price>
+      <offer id="ada22ae6fabccb70" available="false">
+        <name>Смартфон Apple iPhone 17 256 ГБ Blue, eSIM</name>
+        <price>78700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900014</categoryId>
         <vendor>Apple</vendor>
@@ -25473,14 +25480,14 @@
       </offer>
       <offer id="a2b648f56e8ad061" available="false">
         <name>Планшет Apple iPad 11 128 ГБ Silver, Wi-Fi + Cellular</name>
-        <price>55200</price>
+        <price>54700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a1f8737108a0a0b4" available="false">
         <name>Планшет Apple iPad 11 128 ГБ Pink, Wi-Fi + Cellular</name>
-        <price>60700</price>
+        <price>58500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
@@ -25501,7 +25508,7 @@
       </offer>
       <offer id="aad7c394a0c7a938" available="false">
         <name>Планшет Apple iPad 11 256 ГБ Pink, Wi-Fi</name>
-        <price>53700</price>
+        <price>53200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
         <vendor>Apple</vendor>
@@ -25546,6 +25553,34 @@
         <price>85800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900021</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a51e57f2c4a2a545" available="false">
+        <name>Планшет Apple iPad mini 5 256 ГБ Gray, Wi-Fi + Cellular</name>
+        <price>36700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900022</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="ae17a891fcef1021" available="false">
+        <name>Планшет Apple iPad mini 6 64 ГБ Pink, Wi-Fi</name>
+        <price>40000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900022</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a3f70acb8f4625c8" available="false">
+        <name>Планшет Apple iPad mini 6 64 ГБ Pink, Wi-Fi + Cellular</name>
+        <price>45100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900022</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a5a0807f58bbb3cc" available="false">
+        <name>Планшет Apple iPad mini 6 64 ГБ Purple, Wi-Fi + Cellular</name>
+        <price>45100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900022</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a6b7da74d5f57519" available="false">
@@ -25648,28 +25683,21 @@
       </offer>
       <offer id="aa8ff929773af5e2" available="false">
         <name>Планшет Apple iPad Air 11″ M2 512 ГБ Blue, Wi-Fi</name>
-        <price>80300</price>
+        <price>76000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a06f2d89677b9c2d" available="false">
         <name>Планшет Apple iPad Air 11″ M2 512 ГБ Gray, Wi-Fi</name>
-        <price>80300</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900023</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="abd26f8503ba224a" available="false">
-        <name>Планшет Apple iPad Air 11″ M2 512 ГБ Starlight, Wi-Fi</name>
-        <price>80300</price>
+        <price>76000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a4a4345c02a5889d" available="false">
         <name>Планшет Apple iPad Air 11″ M2 512 ГБ Blue, Wi-Fi + Cellular</name>
-        <price>85800</price>
+        <price>83600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -25690,224 +25718,210 @@
       </offer>
       <offer id="ab1b78bc59ef703a" available="false">
         <name>Планшет Apple iPad Air 11″ M2 1 ТБ Blue, Wi-Fi</name>
-        <price>89000</price>
+        <price>84700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a5e4a4e9f36a4341" available="false">
         <name>Планшет Apple iPad Air 11″ M2 1 ТБ Purple, Wi-Fi</name>
-        <price>89000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900023</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a2ec15ebe5318b71" available="false">
-        <name>Планшет Apple iPad Air 11″ M2 1 ТБ Starlight, Wi-Fi</name>
-        <price>89000</price>
+        <price>84700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="af49ada3c16617cc" available="false">
         <name>Планшет Apple iPad Air 11″ M2 1 ТБ Blue, Wi-Fi + Cellular</name>
-        <price>92300</price>
+        <price>87900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a0b1afc12d7338c7" available="false">
         <name>Планшет Apple iPad Air 11″ M2 1 ТБ Purple, Wi-Fi + Cellular</name>
-        <price>92300</price>
+        <price>87900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a14070ad7c923278" available="false">
         <name>Планшет Apple iPad Air 11″ M2 1 ТБ Starlight, Wi-Fi + Cellular</name>
-        <price>92300</price>
+        <price>87900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a0f82cd536bfdd98" available="false">
         <name>Планшет Apple iPad Air 11″ M2 1 ТБ Gray, Wi-Fi + Cellular</name>
-        <price>92900</price>
+        <price>88500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a62dd265d2721d98" available="false">
         <name>Планшет Apple iPad Air 13″ M2 128 ГБ Starlight, Wi-Fi</name>
-        <price>76200</price>
+        <price>72900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac519ff674965150" available="false">
         <name>Планшет Apple iPad Air 13″ M2 128 ГБ Blue, Wi-Fi + Cellular</name>
-        <price>78300</price>
+        <price>75100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a96ef6576da51739" available="false">
         <name>Планшет Apple iPad Air 13″ M2 256 ГБ Blue, Wi-Fi</name>
-        <price>81600</price>
+        <price>80500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a40b40357b0daa4b" available="false">
         <name>Планшет Apple iPad Air 13″ M2 256 ГБ Gray, Wi-Fi</name>
-        <price>81600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900023</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a943d940dfe89623" available="false">
-        <name>Планшет Apple iPad Air 13″ M2 256 ГБ Starlight, Wi-Fi</name>
-        <price>81600</price>
+        <price>80500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a5abd6415d6fc7df" available="false">
         <name>Планшет Apple iPad Air 13″ M2 256 ГБ Gray, Wi-Fi + Cellular</name>
-        <price>86500</price>
+        <price>83200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a3efdcffa2de99c7" available="false">
         <name>Планшет Apple iPad Air 13″ M2 512 ГБ Blue, Wi-Fi</name>
-        <price>90300</price>
+        <price>86000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a296e10c69642fbf" available="false">
         <name>Планшет Apple iPad Air 13″ M2 512 ГБ Blue, Wi-Fi + Cellular</name>
-        <price>94700</price>
+        <price>93600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="af85fcfab2c4db4d" available="false">
         <name>Планшет Apple iPad Air 13″ M2 512 ГБ Gray, Wi-Fi + Cellular</name>
-        <price>94700</price>
+        <price>93600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a1c8f81660a78501" available="false">
         <name>Планшет Apple iPad Air 13″ M2 512 ГБ Purple, Wi-Fi + Cellular</name>
-        <price>94700</price>
+        <price>93600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a140e1f055ee8994" available="false">
         <name>Планшет Apple iPad Air 13″ M2 512 ГБ Starlight, Wi-Fi + Cellular</name>
-        <price>94700</price>
+        <price>93600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ab05943a61a4acf5" available="false">
         <name>Планшет Apple iPad Air 13″ M2 1 ТБ Blue, Wi-Fi</name>
-        <price>101200</price>
+        <price>97400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a9825d58da43d65d" available="false">
         <name>Планшет Apple iPad Air 13″ M2 1 ТБ Purple, Wi-Fi</name>
-        <price>101200</price>
+        <price>97400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a70021aef193d4d2" available="false">
         <name>Планшет Apple iPad Air 13″ M2 1 ТБ Starlight, Wi-Fi</name>
-        <price>101200</price>
+        <price>97400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a009e703bdee93b2" available="false">
         <name>Планшет Apple iPad Air 13″ M2 1 ТБ Blue, Wi-Fi + Cellular</name>
-        <price>103400</price>
+        <price>101800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a42b9172288d947c" available="false">
         <name>Планшет Apple iPad Air 13″ M2 1 ТБ Gray, Wi-Fi + Cellular</name>
-        <price>103400</price>
+        <price>101800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a7f4735d15916e9d" available="false">
         <name>Планшет Apple iPad Air 13″ M2 1 ТБ Purple, Wi-Fi + Cellular</name>
-        <price>103400</price>
+        <price>101800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a6604055cc74356b" available="false">
         <name>Планшет Apple iPad Air 13″ M2 1 ТБ Starlight, Wi-Fi + Cellular</name>
-        <price>103400</price>
+        <price>101800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac0e544e62457b6b" available="false">
         <name>Планшет Apple iPad Air 11″ M3 512 ГБ Purple, Wi-Fi + Cellular</name>
-        <price>98800</price>
+        <price>94500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a689be47fafa272b" available="false">
         <name>Планшет Apple iPad Air 11″ M3 1 ТБ Gray, Wi-Fi + Cellular</name>
-        <price>108100</price>
+        <price>103800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a27e236271fe989d" available="false">
         <name>Планшет Apple iPad Air 11″ M3 1 ТБ Starlight, Wi-Fi + Cellular</name>
-        <price>108100</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900023</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a0bc88f43bc5204a" available="false">
-        <name>Планшет Apple iPad Air 13″ M3 128 ГБ Gray, Wi-Fi + Cellular</name>
-        <price>84300</price>
+        <price>103800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a9147b97c58c2455" available="false">
         <name>Планшет Apple iPad Air 13″ M3 128 ГБ Blue, Wi-Fi + Cellular</name>
-        <price>88100</price>
+        <price>83800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900023</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a0bc88f43bc5204a" available="false">
+        <name>Планшет Apple iPad Air 13″ M3 128 ГБ Gray, Wi-Fi + Cellular</name>
+        <price>83800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a811a2a037dd0c2c" available="false">
         <name>Планшет Apple iPad Air 13″ M3 128 ГБ Purple, Wi-Fi + Cellular</name>
-        <price>88100</price>
+        <price>83800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a20cca23e090aea4" available="false">
         <name>Планшет Apple iPad Air 13″ M3 128 ГБ Starlight, Wi-Fi + Cellular</name>
-        <price>88100</price>
+        <price>83800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -25915,13 +25929,6 @@
       <offer id="a9639b54cda93451" available="false">
         <name>Планшет Apple iPad Air 13″ M3 256 ГБ Gray, Wi-Fi + Cellular</name>
         <price>100100</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900023</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="afe0ed65323d8910" available="false">
-        <name>Планшет Apple iPad Air 13″ M3 1 ТБ Starlight, Wi-Fi + Cellular</name>
-        <price>114900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -25942,14 +25949,14 @@
       </offer>
       <offer id="a6c6c2d76d489ac4" available="false">
         <name>Планшет Apple iPad Air 11″ M4 128 ГБ Purple, Wi-Fi</name>
-        <price>67200</price>
+        <price>66600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac25d0dfc692d43a" available="false">
         <name>Планшет Apple iPad Air 11″ M4 128 ГБ Starlight, Wi-Fi</name>
-        <price>67200</price>
+        <price>66600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -26332,30 +26339,30 @@
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
       </offer>
+      <offer id="a1d1818b375f7e95" available="false">
+        <name>Планшет Apple iPad Pro 11″ M1 256 ГБ Gray, Wi-Fi</name>
+        <price>71100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900024</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a21367ed636a23c0" available="false">
+        <name>Планшет Apple iPad Pro 11″ M2 128 ГБ Silver, Wi-Fi</name>
+        <price>73800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900024</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
       <offer id="a50326df1134e37a" available="false">
         <name>Планшет Apple iPad Pro 11″ M4 512 ГБ Black, Wi-Fi</name>
-        <price>120600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900024</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="ae84f261a6f07fa5" available="false">
-        <name>Планшет Apple iPad Pro 11″ M4 512 ГБ Silver, Wi-Fi</name>
-        <price>120600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900024</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a97653dc9a28cf0e" available="false">
-        <name>Планшет Apple iPad Pro 11″ M4 1 ТБ Black, Wi-Fi + Cellular</name>
-        <price>142400</price>
+        <price>115700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="abd67b57c3ba92cb" available="false">
         <name>Планшет Apple iPad Pro 11″ M4 1 ТБ Silver, Wi-Fi + Cellular, нанотекстурное стекло</name>
-        <price>143500</price>
+        <price>142400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
@@ -26369,70 +26376,56 @@
       </offer>
       <offer id="a64b238e4d1fe107" available="false">
         <name>Планшет Apple iPad Pro 11″ M4 2 ТБ Black, Wi-Fi</name>
-        <price>139200</price>
+        <price>135900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a249d236189f471d" available="false">
         <name>Планшет Apple iPad Pro 11″ M4 2 ТБ Black, Wi-Fi + Cellular</name>
-        <price>147900</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900024</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="abe23402c1519075" available="false">
-        <name>Планшет Apple iPad Pro 11″ M4 2 ТБ Black, Wi-Fi + Cellular, нанотекстурное стекло</name>
-        <price>147900</price>
+        <price>146300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a6d327c57bda8017" available="false">
         <name>Планшет Apple iPad Pro 11″ M4 2 ТБ Silver, Wi-Fi + Cellular</name>
-        <price>147900</price>
+        <price>146300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900024</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="abe23402c1519075" available="false">
+        <name>Планшет Apple iPad Pro 11″ M4 2 ТБ Black, Wi-Fi + Cellular, нанотекстурное стекло</name>
+        <price>146800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="af9ed2c8cb7edb51" available="false">
         <name>Планшет Apple iPad Pro 11″ M4 2 ТБ Silver, Wi-Fi + Cellular, нанотекстурное стекло</name>
-        <price>147900</price>
+        <price>146800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a870bdc2408b8830" available="false">
         <name>Планшет Apple iPad Pro 13″ M4 512 ГБ Black, Wi-Fi + Cellular</name>
-        <price>128500</price>
+        <price>126800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a454889240f743e6" available="false">
         <name>Планшет Apple iPad Pro 13″ M4 1 ТБ Silver, Wi-Fi, нанотекстурное стекло</name>
-        <price>132800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900024</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a26a6a6183222890" available="false">
-        <name>Планшет Apple iPad Pro 13″ M4 1 ТБ Black, Wi-Fi, нанотекстурное стекло</name>
-        <price>133900</price>
+        <price>130700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac1cdd7bfc1ab460" available="false">
         <name>Планшет Apple iPad Pro 13″ M4 1 ТБ Silver, Wi-Fi + Cellular, нанотекстурное стекло</name>
-        <price>143700</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900024</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="af4aefe12b683c75" available="false">
-        <name>Планшет Apple iPad Pro 13″ M4 1 ТБ Black, Wi-Fi + Cellular, нанотекстурное стекло</name>
-        <price>144800</price>
+        <price>142600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
@@ -26446,28 +26439,28 @@
       </offer>
       <offer id="a305fa49b37faf11" available="false">
         <name>Планшет Apple iPad Pro 13″ M4 2 ТБ Silver, Wi-Fi</name>
-        <price>150300</price>
+        <price>147000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a80c29827aad1f62" available="false">
         <name>Планшет Apple iPad Pro 13″ M4 2 ТБ Silver, Wi-Fi, нанотекстурное стекло</name>
-        <price>150300</price>
+        <price>148100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a98d9d1f29c2dfa0" available="false">
         <name>Планшет Apple iPad Pro 13″ M4 2 ТБ Black, Wi-Fi + Cellular</name>
-        <price>154600</price>
+        <price>153500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="af05997b70970843" available="false">
         <name>Планшет Apple iPad Pro 13″ M4 2 ТБ Silver, Wi-Fi + Cellular</name>
-        <price>154600</price>
+        <price>153500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
@@ -26593,56 +26586,56 @@
       </offer>
       <offer id="a89acb34b48de557" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 1 ТБ Black, Wi-Fi, нанотекстурное стекло</name>
-        <price>183000</price>
+        <price>177500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="aabdedd9f01d5011" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 1 ТБ Silver, Wi-Fi, нанотекстурное стекло</name>
-        <price>185200</price>
+        <price>178600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a6f1e6bd169eb172" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 1 ТБ Black, Wi-Fi + Cellular</name>
-        <price>193900</price>
+        <price>180800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a14d70a8127f18b3" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 1 ТБ Silver, Wi-Fi + Cellular</name>
-        <price>193900</price>
+        <price>184100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a04c08709fa3fba1" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 1 ТБ Black, Wi-Fi + Cellular, нанотекстурное стекло</name>
-        <price>197100</price>
+        <price>188400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a443844dc10ebd84" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 1 ТБ Silver, Wi-Fi + Cellular, нанотекстурное стекло</name>
-        <price>198200</price>
+        <price>188400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="adc522eeb03883b0" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 2 ТБ Black, Wi-Fi + Cellular</name>
-        <price>200400</price>
+        <price>185200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a055d8c13b1253d2" available="false">
         <name>Планшет Apple iPad Pro 13″ M5 2 ТБ Silver, Wi-Fi + Cellular</name>
-        <price>200400</price>
+        <price>185200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900024</categoryId>
         <vendor>Apple</vendor>
@@ -26766,16 +26759,16 @@
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="ad0070e288e5a843" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 16 ГБ / 1 ТБ Starlight</name>
+      <offer id="a33c73e213e1a725" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 16 ГБ / 1 ТБ Midnight</name>
         <price>147700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a33c73e213e1a725" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 16 ГБ / 1 ТБ Midnight</name>
-        <price>148700</price>
+      <offer id="ad0070e288e5a843" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 16 ГБ / 1 ТБ Starlight</name>
+        <price>147700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
@@ -26810,128 +26803,135 @@
       </offer>
       <offer id="a408b047617c81b6" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 24 ГБ / 1 ТБ Starlight</name>
-        <price>168200</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900027</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a5e7c5a5a5ae3b18" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 24 ГБ / 1 ТБ Silver</name>
-        <price>169100</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900027</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a5147e1f3e3cf6ed" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Silver</name>
-        <price>191500</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900027</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a146935626c7902c" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Sky Blue</name>
-        <price>191500</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900027</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="aa2e51f9f860ebd6" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Starlight</name>
-        <price>191500</price>
+        <price>163100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a46bd4b4dbb8b1c9" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Starlight, русская клавиатура</name>
-        <price>192000</price>
+        <price>174600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a5be3eef62a9ddc4" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Midnight</name>
-        <price>222000</price>
+      <offer id="a146935626c7902c" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Sky Blue</name>
+        <price>178900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="af4c4af27c55e46c" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Silver</name>
-        <price>222000</price>
+      <offer id="aa2e51f9f860ebd6" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Starlight</name>
+        <price>178900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a0cff9a0c283dae8" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Sky Blue</name>
-        <price>222000</price>
+      <offer id="a0b0e65d29686bfa" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Midnight</name>
+        <price>181100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="aac511395c8eaeae" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Starlight</name>
-        <price>222000</price>
+      <offer id="a5147e1f3e3cf6ed" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 512 ГБ Silver</name>
+        <price>181600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a16401d0f4cc159c" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Starlight, русская клавиатура</name>
-        <price>222500</price>
+        <price>205100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900027</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a0cff9a0c283dae8" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Sky Blue</name>
+        <price>207300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900027</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="aac511395c8eaeae" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Starlight</name>
+        <price>207300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900027</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a5be3eef62a9ddc4" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Midnight</name>
+        <price>208300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900027</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="af4c4af27c55e46c" available="false">
+        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 1 ТБ Silver</name>
+        <price>214300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ad9446092e0a4a11" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 2 ТБ Starlight, русская клавиатура</name>
-        <price>269400</price>
+        <price>249800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a331463d5b6dcec4" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 2 ТБ Midnight</name>
-        <price>271000</price>
+        <price>259600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a225ec5cee76f8c2" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 2 ТБ Silver</name>
-        <price>271000</price>
+        <price>259600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac78183326cfb780" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 2 ТБ Sky Blue</name>
-        <price>271000</price>
+        <price>259600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac366e83533cb0ad" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 2 ТБ Starlight</name>
-        <price>271000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900027</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a0a3d61d14631f39" available="false">
-        <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 4 ТБ Silver</name>
-        <price>367500</price>
+        <price>259600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a6db531ceda0a237" available="false">
         <name>Ноутбук Apple MacBook Air 13″ M5 32 ГБ / 4 ТБ Starlight, русская клавиатура</name>
-        <price>367500</price>
+        <price>327200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900027</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a3386f3ac00430e0" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M2 16 ГБ / 1 ТБ Midnight</name>
+        <price>135300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900028</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a9d341ff53ea0be9" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M3 16 ГБ / 512 ГБ Starlight</name>
+        <price>131000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a8d9d99ba617fe80" available="false">
@@ -26964,21 +26964,21 @@
       </offer>
       <offer id="ab2114e6dfd5478a" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M4 16 ГБ / 1 ТБ Sky Blue</name>
-        <price>176200</price>
+        <price>178400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a78c42917cd7e7ac" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M4 16 ГБ / 1 ТБ Starlight</name>
-        <price>176500</price>
+        <price>179800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a94499bbd2d55218" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M4 24 ГБ / 1 ТБ Sky Blue</name>
-        <price>192000</price>
+        <price>194200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
@@ -27018,16 +27018,16 @@
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a6762ef5f94a6645" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 16 ГБ / 1 ТБ Midnight</name>
-        <price>162200</price>
+      <offer id="a9359eb1c4ad9a3c" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 16 ГБ / 1 ТБ Starlight</name>
+        <price>159100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a9359eb1c4ad9a3c" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 16 ГБ / 1 ТБ Starlight</name>
-        <price>162200</price>
+      <offer id="a6762ef5f94a6645" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 16 ГБ / 1 ТБ Midnight</name>
+        <price>160100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
@@ -27062,21 +27062,21 @@
       </offer>
       <offer id="acb4022f16fb07c4" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 24 ГБ / 1 ТБ Starlight</name>
-        <price>182200</price>
+        <price>179200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a6e567d2febfed71" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 24 ГБ / 1 ТБ Midnight</name>
-        <price>183200</price>
+        <price>180000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a721045ef37a7cea" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 24 ГБ / 1 ТБ Sky Blue</name>
-        <price>183200</price>
+        <price>181000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
@@ -27090,161 +27090,140 @@
       </offer>
       <offer id="a22313af17335e87" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 512 ГБ Midnight</name>
-        <price>215400</price>
+        <price>198500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="af4bfc6bdd349401" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 512 ГБ Silver</name>
-        <price>215400</price>
+        <price>198500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a59a629b518c4999" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 512 ГБ Sky Blue</name>
-        <price>215400</price>
+        <price>198500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a0aee5e9cebb3c17" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 512 ГБ Starlight</name>
-        <price>215400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900028</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a872328ad2841ad6" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 512 ГБ Starlight, русская клавиатура</name>
-        <price>216000</price>
+        <price>198500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ab08d70c8fdf3d35" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 1 ТБ Midnight</name>
-        <price>246000</price>
+        <price>232300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a49b6d08b9011cd1" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 1 ТБ Silver</name>
-        <price>246000</price>
+        <price>232300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a327754bd2c410df" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 1 ТБ Sky Blue</name>
-        <price>246000</price>
+        <price>232300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a628e961bac796e3" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 1 ТБ Starlight</name>
-        <price>246000</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900028</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a673e521c50393ac" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Sky Blue</name>
-        <price>292300</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900028</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a5be7f38b1168561" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Midnight</name>
-        <price>292800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900028</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a993c2dad82ec99f" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Silver</name>
-        <price>292800</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900028</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a42d2667d816dbfe" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Starlight</name>
-        <price>292800</price>
+        <price>232300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="abe5658114f9e28d" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Midnight, русская клавиатура</name>
-        <price>293400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900028</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a1a434c7f34011f4" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Silver, русская клавиатура</name>
-        <price>293400</price>
+        <price>272700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a837b2a6af318d08" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Sky Blue, русская клавиатура</name>
-        <price>293400</price>
+        <price>272700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a4c941d4390c58e8" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Starlight, русская клавиатура</name>
-        <price>293400</price>
+        <price>272700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a9b2ed69bf4e4aa8" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 4 ТБ Starlight, русская клавиатура</name>
-        <price>390400</price>
+      <offer id="a1a434c7f34011f4" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Silver, русская клавиатура</name>
+        <price>274800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900028</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a5be7f38b1168561" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Midnight</name>
+        <price>280300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900028</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a993c2dad82ec99f" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Silver</name>
+        <price>280300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900028</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a673e521c50393ac" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Sky Blue</name>
+        <price>280300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900028</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a42d2667d816dbfe" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 2 ТБ Starlight</name>
+        <price>280300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a73df93108906b21" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 4 ТБ Midnight, русская клавиатура</name>
-        <price>390900</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900028</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a8d5b1b9d7669204" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 4 ТБ Silver, русская клавиатура</name>
-        <price>390900</price>
+        <price>333700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a8b615d51f642039" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 4 ТБ Sky Blue, русская клавиатура</name>
-        <price>390900</price>
+        <price>333700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="adffe7a014f74b25" available="false">
-        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 4 ТБ Sky Blue</name>
-        <price>391500</price>
+      <offer id="a9b2ed69bf4e4aa8" available="false">
+        <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 4 ТБ Starlight, русская клавиатура</name>
+        <price>333700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a839d2ef5c3c69a5" available="false">
         <name>Ноутбук Apple MacBook Air 15″ M5 32 ГБ / 4 ТБ Starlight</name>
-        <price>391500</price>
+        <price>334800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900028</categoryId>
         <vendor>Apple</vendor>
@@ -27368,13 +27347,6 @@
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="aedc858b43d79386" available="false">
-        <name>Ноутбук Apple MacBook Pro 14″ M5 Pro (18 CPU, 20 GPU) 48 ГБ / 1 ТБ Silver, русская клавиатура</name>
-        <price>401600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900030</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
       <offer id="a538b8e7dc0be029" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Pro (18 CPU, 20 GPU) 48 ГБ / 1 ТБ Silver</name>
         <price>402100</price>
@@ -27419,56 +27391,42 @@
       </offer>
       <offer id="a96c1c0e8993b23b" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 64 ГБ / 2 ТБ Silver, русская клавиатура</name>
-        <price>560700</price>
+        <price>556400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ad626c9e7cd4a7d1" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 64 ГБ / 2 ТБ Space Black, русская клавиатура</name>
-        <price>560700</price>
+        <price>556400</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ae67b867c03b6159" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 64 ГБ / 4 ТБ Silver, русская клавиатура</name>
-        <price>644600</price>
+        <price>647900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ac606f083faedf38" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 64 ГБ / 4 ТБ Space Black, русская клавиатура</name>
-        <price>644600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900030</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a43e24d49c4cab28" available="false">
-        <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 4 ТБ Silver, русская клавиатура</name>
-        <price>777600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900030</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a3b5b6e045a0b301" available="false">
-        <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 4 ТБ Space Black, русская клавиатура</name>
-        <price>777600</price>
+        <price>647900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a65114ed4a09c0a9" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 8 ТБ Silver, русская клавиатура</name>
-        <price>928000</price>
+        <price>958600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="ad803c53cac355c6" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 8 ТБ Space Black, русская клавиатура</name>
-        <price>928000</price>
+        <price>958600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
@@ -27566,21 +27524,7 @@
       </offer>
       <offer id="a32628a8f8c9a29a" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Pro (18 CPU, 20 GPU) 64 ГБ / 1 ТБ Space Black, русская клавиатура</name>
-        <price>475700</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900031</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a801690341861680" available="false">
-        <name>Ноутбук Apple MacBook Pro 16″ M5 Pro (18 CPU, 20 GPU) 64 ГБ / 2 ТБ Silver, русская клавиатура</name>
-        <price>510600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900031</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="af4d2e8f52487034" available="false">
-        <name>Ноутбук Apple MacBook Pro 16″ M5 Pro (18 CPU, 20 GPU) 64 ГБ / 2 ТБ Space Black, русская клавиатура</name>
-        <price>510600</price>
+        <price>465900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
@@ -27615,49 +27559,42 @@
       </offer>
       <offer id="a622213e4dd89720" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 64 ГБ / 2 ТБ Silver, русская клавиатура</name>
-        <price>595600</price>
+        <price>589100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="aea6d6391816f766" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 64 ГБ / 2 ТБ Space Black, русская клавиатура</name>
-        <price>595600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900031</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a9aaaaa59c1f9dc2" available="false">
-        <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 8 ТБ Silver</name>
-        <price>971600</price>
+        <price>589100</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a1f0673d87273f91" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 8 ТБ Space Black</name>
-        <price>971600</price>
+        <price>928000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a4da6e5ae989964f" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 8 ТБ Space Black, нанотекстурное стекло</name>
-        <price>982500</price>
+        <price>938900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="acc303a73cf4f877" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 8 ТБ Silver, русская клавиатура</name>
-        <price>993400</price>
+        <price>988000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a70e6fce1cd6d6b3" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 128 ГБ / 8 ТБ Space Black, русская клавиатура</name>
-        <price>993400</price>
+        <price>988000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
@@ -28586,20 +28523,6 @@
         <categoryId>900041</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="ac46ce915844d176" available="false">
-        <name>Наушники Apple AirPods Max 2 Blue</name>
-        <price>43700</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900041</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a17cf7fc1120e707" available="false">
-        <name>Наушники Apple AirPods Max 2 Midnight</name>
-        <price>43700</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900041</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
       <offer id="acbf89b940e3c59d" available="false">
         <name>Наушники Apple AirPods Max 2 Orange</name>
         <price>43700</price>
@@ -28607,9 +28530,23 @@
         <categoryId>900041</categoryId>
         <vendor>Apple</vendor>
       </offer>
+      <offer id="a17cf7fc1120e707" available="false">
+        <name>Наушники Apple AirPods Max 2 Midnight</name>
+        <price>44100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900041</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
       <offer id="a711460dc12ad2cb" available="false">
         <name>Наушники Apple AirPods Max 2 Starlight</name>
         <price>44100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900041</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="ac46ce915844d176" available="false">
+        <name>Наушники Apple AirPods Max 2 Blue</name>
+        <price>44600</price>
         <currencyId>RUB</currencyId>
         <categoryId>900041</categoryId>
         <vendor>Apple</vendor>
