@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 17:14">
+<yml_catalog date="2026-12-11 23:18">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24255,7 +24255,7 @@
       </offer>
       <offer id="a99b8bfa9ca6b0b9" available="false">
         <name>Смартфон Apple iPhone 16 Plus 128 ГБ Teal, SIM + eSIM</name>
-        <price>77600</price>
+        <price>76500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900010</categoryId>
         <vendor>Apple</vendor>
@@ -24599,13 +24599,6 @@
       <offer id="a89995016cbc44b6" available="false">
         <name>Смартфон Apple iPhone Air 1 ТБ Blue, eSIM</name>
         <price>90500</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900015</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="aebed2bcf08d9eed" available="false">
-        <name>Смартфон Apple iPhone Air 1 ТБ Black, eSIM</name>
-        <price>101000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900015</categoryId>
         <vendor>Apple</vendor>
@@ -25571,7 +25564,7 @@
       </offer>
       <offer id="a72fcab71841ff98" available="false">
         <name>Планшет Apple iPad mini 8 128 ГБ Midnight, Wi-Fi</name>
-        <price>76000</price>
+        <price>72700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900022</categoryId>
         <vendor>Apple</vendor>
@@ -25592,14 +25585,14 @@
       </offer>
       <offer id="a8cdf599cf3a6f9f" available="false">
         <name>Планшет Apple iPad mini 8 256 ГБ Midnight, Wi-Fi</name>
-        <price>85800</price>
+        <price>84700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900022</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a88e5eeeb09b5292" available="false">
         <name>Планшет Apple iPad mini 8 256 ГБ Starlight, Wi-Fi</name>
-        <price>86300</price>
+        <price>85200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900022</categoryId>
         <vendor>Apple</vendor>
@@ -27746,13 +27739,6 @@
         <categoryId>900036</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="af9808905d0c4df4" available="false">
-        <name>Смарт-часы Apple Watch Series 11 46 мм Rose Gold, Sport Band S/M</name>
-        <price>35600</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900036</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
       <offer id="a79395133f04009a" available="false">
         <name>Смарт-часы Apple Watch Series 11 46 мм Space Gray, Sport Band S/M</name>
         <price>35800</price>
@@ -27769,13 +27755,6 @@
       </offer>
       <offer id="ad36ab632389df96" available="false">
         <name>Смарт-часы Apple Watch Series 11 46 мм Jet Black, Sport Band M/L</name>
-        <price>36200</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900036</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="aab2a3113102d6f0" available="false">
-        <name>Смарт-часы Apple Watch Series 11 46 мм Rose Gold, Sport Band M/L</name>
         <price>36200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900036</categoryId>
@@ -27798,6 +27777,20 @@
       <offer id="adad71f452995219" available="false">
         <name>Смарт-часы Apple Watch Series 11 46 мм Silver, Purple Sport Band M/L</name>
         <price>36500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900036</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="aab2a3113102d6f0" available="false">
+        <name>Смарт-часы Apple Watch Series 11 46 мм Rose Gold, Sport Band M/L</name>
+        <price>37300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900036</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="af9808905d0c4df4" available="false">
+        <name>Смарт-часы Apple Watch Series 11 46 мм Rose Gold, Sport Band S/M</name>
+        <price>38900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900036</categoryId>
         <vendor>Apple</vendor>
