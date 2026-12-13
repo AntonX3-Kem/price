@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-14 00:53">
+<yml_catalog date="2026-12-14 06:58">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24141,13 +24141,6 @@
         <categoryId>900007</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a669492c9bf30393" available="false">
-        <name>Смартфон Apple iPhone 16e 128 ГБ Black, eSIM</name>
-        <price>52500</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900008</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
       <offer id="a698fe99eb59de9c" available="false">
         <name>Смартфон Apple iPhone 16e 256 ГБ White, 2 SIM</name>
         <price>54700</price>
@@ -24248,14 +24241,14 @@
       </offer>
       <offer id="a8e4883c4e6c3761" available="false">
         <name>Смартфон Apple iPhone 16 Plus 128 ГБ Black, SIM + eSIM</name>
-        <price>76500</price>
+        <price>76000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900010</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a99b8bfa9ca6b0b9" available="false">
         <name>Смартфон Apple iPhone 16 Plus 128 ГБ Teal, SIM + eSIM</name>
-        <price>76500</price>
+        <price>76000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900010</categoryId>
         <vendor>Apple</vendor>
@@ -24269,7 +24262,7 @@
       </offer>
       <offer id="a47bc79769388033" available="false">
         <name>Смартфон Apple iPhone 16 Plus 256 ГБ White, SIM + eSIM</name>
-        <price>80200</price>
+        <price>78500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900010</categoryId>
         <vendor>Apple</vendor>
@@ -24290,28 +24283,56 @@
       </offer>
       <offer id="a0fd7d33dc782004" available="false">
         <name>Смартфон Apple iPhone 16 Plus 256 ГБ Ultramarine, SIM + eSIM</name>
-        <price>86300</price>
+        <price>84700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900010</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="aa04404785ea1e80" available="false">
-        <name>Смартфон Apple iPhone 16 Pro 128 ГБ Desert, 2 SIM</name>
-        <price>93400</price>
+      <offer id="ae9ff6a0c26d1a62" available="false">
+        <name>Смартфон Apple iPhone 16 Plus 512 ГБ Black, eSIM</name>
+        <price>82500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900010</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a9697f183aef6af5" available="false">
+        <name>Смартфон Apple iPhone 16 Plus 512 ГБ Ultramarine, SIM + eSIM</name>
+        <price>93500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900010</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a7421b4a747aa479" available="false">
+        <name>Смартфон Apple iPhone 16 Plus 512 ГБ White, SIM + eSIM</name>
+        <price>98300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900010</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="af38e52d31ecc233" available="false">
+        <name>Смартфон Apple iPhone 16 Pro 128 ГБ White, 2 SIM</name>
+        <price>88500</price>
         <currencyId>RUB</currencyId>
         <categoryId>900011</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="aa04404785ea1e80" available="false">
+        <name>Смартфон Apple iPhone 16 Pro 128 ГБ Desert, 2 SIM</name>
+        <price>95600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900011</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a66ea1feaf73490f" available="false">
+        <name>Смартфон Apple iPhone 16 Pro Max 256 ГБ White, eSIM</name>
+        <price>99400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900012</categoryId>
         <vendor>Apple</vendor>
       </offer>
       <offer id="a367d8f82e3da217" available="false">
         <name>Смартфон Apple iPhone 16 Pro Max 256 ГБ Desert, SIM + eSIM</name>
         <price>100400</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900012</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a66ea1feaf73490f" available="false">
-        <name>Смартфон Apple iPhone 16 Pro Max 256 ГБ White, eSIM</name>
-        <price>101700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900012</categoryId>
         <vendor>Apple</vendor>
