@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13 12:03">
+<yml_catalog date="2026-12-13 18:50">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24731,7 +24731,7 @@
       </offer>
       <offer id="a09bcc3a47f027f8" available="false">
         <name>Смартфон Apple iPhone 17 Pro 1 ТБ Silver, eSIM</name>
-        <price>148200</price>
+        <price>149200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900016</categoryId>
         <vendor>Apple</vendor>
@@ -25354,7 +25354,7 @@
       </offer>
       <offer id="a1368301542b8171" available="false">
         <name>Смартфон Apple iPhone 18 Pro Max 2 ТБ Burgundy, SIM + eSIM</name>
-        <price>269700</price>
+        <price>267700</price>
         <currencyId>RUB</currencyId>
         <categoryId>900019</categoryId>
         <vendor>Apple</vendor>
@@ -25627,7 +25627,7 @@
       </offer>
       <offer id="addad4f2108f3f9b" available="false">
         <name>Планшет Apple iPad Air 11″ M2 512 ГБ Gray, Wi-Fi + Cellular</name>
-        <price>83600</price>
+        <price>85800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -26209,13 +26209,6 @@
       <offer id="a04ee097886af741" available="false">
         <name>Планшет Apple iPad Air 13″ M4 512 ГБ Starlight, Wi-Fi + Cellular</name>
         <price>155700</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900023</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="a183415abb92c552" available="false">
-        <name>Планшет Apple iPad Air 13″ M4 1 ТБ Blue, Wi-Fi</name>
-        <price>157900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900023</categoryId>
         <vendor>Apple</vendor>
@@ -27209,7 +27202,7 @@
       </offer>
       <offer id="a3d00e71dfe12474" available="false">
         <name>Ноутбук Apple MacBook Pro 14″ M5 Pro (15 CPU, 16 GPU) 24 ГБ / 1 ТБ Silver</name>
-        <price>246700</price>
+        <price>270000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900030</categoryId>
         <vendor>Apple</vendor>
@@ -27462,6 +27455,13 @@
       <offer id="af5d38077b5a9797" available="false">
         <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 48 ГБ / 2 ТБ Silver</name>
         <price>449400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900031</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a3d1f6d60ad965ae" available="false">
+        <name>Ноутбук Apple MacBook Pro 16″ M5 Max (18 CPU, 40 GPU) 64 ГБ / 2 ТБ Space Black</name>
+        <price>562900</price>
         <currencyId>RUB</currencyId>
         <categoryId>900031</categoryId>
         <vendor>Apple</vendor>
@@ -28159,13 +28159,6 @@
         <categoryId>900039</categoryId>
         <vendor>Apple</vendor>
       </offer>
-      <offer id="a61d295ba32d30fc" available="false">
-        <name>Смарт-часы Apple Watch Ultra 3 49 мм Natural, Anchor Blue Ocean Band</name>
-        <price>61200</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900039</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
       <offer id="a2f4e73f8243417d" available="false">
         <name>Смарт-часы Apple Watch Ultra 3 49 мм Natural, Blue/Bright Blue Trail Loop S/M</name>
         <price>64800</price>
@@ -28225,6 +28218,13 @@
       <offer id="a069198dba98535b" available="false">
         <name>Смарт-часы Apple Watch Ultra 3 49 мм Black, Ocean Band</name>
         <price>66100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900039</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
+      <offer id="a61d295ba32d30fc" available="false">
+        <name>Смарт-часы Apple Watch Ultra 3 49 мм Natural, Anchor Blue Ocean Band</name>
+        <price>68300</price>
         <currencyId>RUB</currencyId>
         <categoryId>900039</categoryId>
         <vendor>Apple</vendor>
