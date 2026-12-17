@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 22:20">
+<yml_catalog date="2026-12-18 04:44">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -24372,6 +24372,13 @@
         <categoryId>900012</categoryId>
         <vendor>Apple</vendor>
       </offer>
+      <offer id="adb476f955ec3408" available="false">
+        <name>Смартфон Apple iPhone 16 Pro Max 1 ТБ Desert, 2 SIM</name>
+        <price>141400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900012</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
       <offer id="a1fa55d3ca40cc4e" available="false">
         <name>Смартфон Apple iPhone 17e 256 ГБ Black, eSIM</name>
         <price>63700</price>
@@ -24717,7 +24724,7 @@
       </offer>
       <offer id="a72edc9d1229d8ac" available="false">
         <name>Смартфон Apple iPhone 17 Pro 512 ГБ Blue, SIM + eSIM</name>
-        <price>141200</price>
+        <price>139200</price>
         <currencyId>RUB</currencyId>
         <categoryId>900016</categoryId>
         <vendor>Apple</vendor>
