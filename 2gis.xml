@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 09:58">
+<yml_catalog date="2026-12-17 16:06">
   <shop>
     <name>A-Service42</name>
     <company>A-Service42</company>
@@ -25557,7 +25557,7 @@
       </offer>
       <offer id="ac8589092a577396" available="false">
         <name>Планшет Apple iPad mini 7 128 ГБ Blue, Wi-Fi + Cellular</name>
-        <price>76000</price>
+        <price>73800</price>
         <currencyId>RUB</currencyId>
         <categoryId>900022</categoryId>
         <vendor>Apple</vendor>
@@ -28460,6 +28460,13 @@
         <categoryId>900041</categoryId>
         <vendor>Apple</vendor>
       </offer>
+      <offer id="acbf89b940e3c59d" available="false">
+        <name>Наушники Apple AirPods Max 2 Orange</name>
+        <price>52200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>900041</categoryId>
+        <vendor>Apple</vendor>
+      </offer>
       <offer id="a17cf7fc1120e707" available="false">
         <name>Наушники Apple AirPods Max 2 Midnight</name>
         <price>54700</price>
@@ -28470,13 +28477,6 @@
       <offer id="a711460dc12ad2cb" available="false">
         <name>Наушники Apple AirPods Max 2 Starlight</name>
         <price>55700</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>900041</categoryId>
-        <vendor>Apple</vendor>
-      </offer>
-      <offer id="acbf89b940e3c59d" available="false">
-        <name>Наушники Apple AirPods Max 2 Orange</name>
-        <price>56000</price>
         <currencyId>RUB</currencyId>
         <categoryId>900041</categoryId>
         <vendor>Apple</vendor>
